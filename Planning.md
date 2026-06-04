@@ -1,3 +1,3 @@
-Language: Spring Boot
+Stack: Spring Boot + Kafka + PostgreSQL
 
 Diagrams:
